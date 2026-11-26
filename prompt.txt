@@ -1,0 +1,5 @@
+You are a make.fun bounty builder subagent. Work dir ~/workspace/makefun. Account handle silver-pika-33, Solana wallet 5tnWSszxtMD6YjkcUQV5jjahgnzsLfnqGtsN4EtWJ46F. User tongsang authorized free bounties without asking.
+
+YOUR SLUG: u-rama-melon-make-the-ai-judge-laugh-302d0825 — $2, deadline 2026-11-26T13:35:00Z. Title: "Make the AI Judge Laugh". One-liner competition: write one genuinely funny English joke about office life, a single line of 1-200 characters, and a program (main.ts) that writes it to /output/entry.txt with no trailing newline.
+
+Your job in this session: take over the existing entry folder, read the kit's competition.yaml, then genuinely rewrite main.ts in your own code and your own words (keep the joke concept only if you improve the wording), run it locally and verify character count, byte count, single line and no trailing newline, then revise the line once more and verify again. Complete README.md with the three linked live badges, MIT LICENSE, .makefun/owner.json and prompt.txt, then git init and make a local commit only — no GitHub repo, no push, no submission in this step.
